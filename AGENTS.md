@@ -10,7 +10,7 @@ This repository contains a standalone, modular **Nixvim** configuration packaged
 
 - **Framework**: [Nixvim](https://github.com/nix-community/nixvim) with `flake-parts`
 - **Primary Language**: Nix (with embedded Lua configurations via Nixvim options)
-- **Supported Systems**: `x86_64-linux`, `aarch64-linux`, `aarch64-darwin`
+- **Supported Systems**: `x86_64-linux`, `aarch64-darwin`
 
 ---
 
